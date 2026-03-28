@@ -1,0 +1,1 @@
+TinyCad_Kicad2 ..\..\TinyCAD\*.tclib ..\..\Kicad2
